@@ -392,27 +392,30 @@
     },
     {
       "id": "s1795417089775-575P2Q",
-      "status": "planned",
+      "status": "done",
       "message": {
-        "en": "We're reading your idea — back soon!",
-        "ja": "読んでいます。少し待っててね！"
-      }
+        "en": "We found what made it slow while you play: the game kept sending the same message to your screen. Fixed in 9.1 — tell us if it still feels laggy!",
+        "ja": "プレイ中が重かった原因を見つけました。同じ表示を何度も送っていたのを直しました（9.1）。まだ重かったら教えてね！"
+      },
+      "version": "9.1"
     },
     {
       "id": "s1795417150270-G6HFTH",
-      "status": "planned",
+      "status": "done",
       "message": {
-        "en": "We're reading your idea — back soon!",
-        "ja": "読んでいます。少し待っててね！"
-      }
+        "en": "Done! Turn on Settings → Graphics → Patterns on every material, and plastic, metal, glass and more get patterns too.",
+        "ja": "できました！設定 → グラフィック →「すべての素材に模様」をオンにすると、プラスチックや金属やガラスにも模様がつくよ。"
+      },
+      "version": "9.1"
     },
     {
       "id": "s1795417210733-T9HJCQ",
-      "status": "planned",
+      "status": "done",
       "message": {
-        "en": "We're reading your idea — back soon!",
-        "ja": "読んでいます。少し待っててね！"
-      }
+        "en": "Wood, stone, brick, grass and ice are now drawn in finer detail. More detail is on the way, step by step!",
+        "ja": "木・石・レンガ・草・氷を、もっとこまかく描くようにしました。これからも少しずつ細かくしていくね！"
+      },
+      "version": "9.1"
     }
   ]
 }

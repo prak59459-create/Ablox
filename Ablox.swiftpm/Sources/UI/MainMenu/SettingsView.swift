@@ -490,6 +490,11 @@ struct SettingsView: View {
                     settingLabel(L("Detailed characters"), L("Shoes, hands, a belt and other small parts on everyone. Off keeps the plain block characters."))
                 }
                 .tint(Ablox.Palette.accent)
+
+                Toggle(isOn: $settings.preferences.patternsOnEveryMaterial) {
+                    settingLabel(L("Patterns on every material"), L("Plastic, metal, glass, matte and neon get a pattern too, like wood and brick. From the next game you start; a little more for the iPad to draw."))
+                }
+                .tint(Ablox.Palette.accent)
             }
         }
     }

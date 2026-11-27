@@ -1,16 +1,22 @@
 {
   "app": "Ablox",
-  "version": "9.0",
-  "build": 79,
+  "version": "9.1",
+  "build": 80,
   "protocol": 8,
-  "date": "2026-10-22",
+  "date": "2026-11-27",
   "package": "Ablox.swiftpm",
   "notes": {
     "en": [
-      "Last Survivor Games: lighter while you play among the 100 — positions of a crowd are found straight away instead of one by one, playing alone no longer packs 100 movements a step for nobody, and name tags are worked out with less work each frame"
+      "Last Survivor Games: lighter while you play — the host no longer sends the same screen item (a warning, a timer) to your iPad every frame, and your iPad only redraws its game screen when something on it really changed",
+      "Settings → Graphics → Patterns on every material: plastic, metal, glass, matte and neon get a pattern too, like wood and brick",
+      "Wood, stone, brick, grass, ice and water are drawn in finer detail: fibres and plank seams, worn stone, bricks with pits and edges, thin blades of grass, bubbles in ice",
+      "Show frame rate now also shows how long each part of a frame takes and how often the game screen is redrawn"
     ],
     "ja": [
-      "Last Survivor Games：100人の 中で プレイしている ときを 軽く しました。100人の 位置を 1人ずつ さがさずに すぐ 見つけ、ひとりで 遊ぶ ときは だれも 受け取らない 100人分の 動きを つめるのを やめ、名前の 計算も へらしました"
+      "Last Survivor Games：プレイ中を 軽く しました。同じ 画面の 表示（注意や 時計）を 毎フレーム iPad に 送るのを やめ、画面の 中身が 本当に 変わった ときだけ 描き直します",
+      "設定 → グラフィック →「すべての素材に模様」：プラスチック・金属・ガラス・マット・ネオンにも、木やレンガのような 模様が つきます",
+      "木・石・レンガ・草・氷・水を もっと こまかく 描きます（木の すじと 板の つぎめ、石の むら、レンガの 穴と ふち、細い 草、氷の 中の あわ）",
+      "「フレームレートを表示」に、フレームの 各部分の 時間と 画面を 描き直した 回数も 出ます"
     ]
   }
 }
