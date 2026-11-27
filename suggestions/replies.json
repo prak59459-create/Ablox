@@ -389,6 +389,30 @@
         "ja": "どんな ときに おきるか 教えてくれて ありがとう！100人の 中で 遊ぶ ときの 手間を へらして、軽く しました。"
       },
       "version": "9.0"
+    },
+    {
+      "id": "s1795417089775-575P2Q",
+      "status": "planned",
+      "message": {
+        "en": "We're reading your idea — back soon!",
+        "ja": "読んでいます。少し待っててね！"
+      }
+    },
+    {
+      "id": "s1795417150270-G6HFTH",
+      "status": "planned",
+      "message": {
+        "en": "We're reading your idea — back soon!",
+        "ja": "読んでいます。少し待っててね！"
+      }
+    },
+    {
+      "id": "s1795417210733-T9HJCQ",
+      "status": "planned",
+      "message": {
+        "en": "We're reading your idea — back soon!",
+        "ja": "読んでいます。少し待っててね！"
+      }
     }
   ]
 }
